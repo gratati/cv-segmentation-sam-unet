@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+numpy
+tensorflow
+matplotlib
+segment-anything
+pyngrok
+flask
+flask-cors
+streamlit-image-coordinates
+gdown
