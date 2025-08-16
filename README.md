@@ -81,11 +81,6 @@ streamlit run app.py
 
 python
 
-
-1
-2
-3
-4
 from pyngrok import ngrok
 ngrok.set_auth_token("ваш_токен")
 public_url = ngrok.connect(8501)
@@ -104,22 +99,6 @@ data/output_sam/ — для SAM
 data/output_unet/ — для U-Net
  📁 Структура проекта
 
-
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
 CV_segmentation/
 ├── app.py                  # Streamlit UI
 ├── pipeline.py             # Логика обработки
